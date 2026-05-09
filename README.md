@@ -1,6 +1,6 @@
 # ShopSphere API - Modern E-Ticaret Backend & Frontend
 
-Bu proje, 3. sınıf staj başvuruları için kurumsal standartlarda geliştirilmiş, tam kapsamlı bir mini e-ticaret platformudur. N-Tier (Katmanlı) Mimari prensipleriyle geliştirilen backend ve modern, premium tasarımlı frontend bileşenlerinden oluşmaktadır.
+Bu proje, kurumsal standartlarda geliştirilmiş, tam kapsamlı bir mini e-ticaret platformudur. N-Tier (Katmanlı) Mimari prensipleriyle geliştirilen backend ve modern, premium tasarımlı frontend bileşenlerinden oluşmaktadır.
 
 ## 🚀 Teknolojiler
 
