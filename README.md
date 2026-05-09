@@ -44,3 +44,11 @@ Bu proje, 3. sınıf staj başvuruları için kurumsal standartlarda geliştiril
 ## 📄 Lisans
 
 Bu proje bir portfolyo çalışması olarak hazırlanmıştır.
+
+<img width="1900" height="769" alt="Ekran görüntüsü 2026-05-09 163542" src="https://github.com/user-attachments/assets/4466cc64-d148-4c93-ba06-baef95b85683" />
+<img width="1911" height="711" alt="Ekran görüntüsü 2026-05-09 163517" src="https://github.com/user-attachments/assets/97f7eac3-1775-4298-9929-74ac3308d9ee" />
+<img width="1889" height="847" alt="image" src="https://github.com/user-attachments/assets/57f97715-1718-4e3f-92a2-b0e80f0a3a20" />
+<img width="1909" height="837" alt="Ekran görüntüsü 2026-05-09 163609" src="https://github.com/user-attachments/assets/214a6413-d8cc-47f1-8f79-e9a1242a9c21" />
+
+
+
